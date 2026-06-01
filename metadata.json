@@ -1,0 +1,6 @@
+{
+  "name": "ZengoRide Tokyo",
+  "description": "Luxury private car hire and premium executive chauffeur service in Tokyo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
